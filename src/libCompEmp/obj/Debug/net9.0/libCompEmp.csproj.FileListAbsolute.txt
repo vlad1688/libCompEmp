@@ -1,0 +1,12 @@
+C:\Users\User\Downloads\libCompEmp\src\libCompEmp\obj\Debug\net9.0\libCompEmp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\libCompEmp\src\libCompEmp\obj\Debug\net9.0\libCompEmp.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\libCompEmp\src\libCompEmp\obj\Debug\net9.0\libCompEmp.AssemblyInfo.cs
+C:\Users\User\Downloads\libCompEmp\src\libCompEmp\obj\Debug\net9.0\libCompEmp.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\libCompEmp\src\libCompEmp\bin\Debug\net9.0\libCompEmp.deps.json
+C:\Users\User\Downloads\libCompEmp\src\libCompEmp\bin\Debug\net9.0\libCompEmp.dll
+C:\Users\User\Downloads\libCompEmp\src\libCompEmp\bin\Debug\net9.0\libCompEmp.pdb
+C:\Users\User\Downloads\libCompEmp\src\libCompEmp\obj\Debug\net9.0\libCompEmp.dll
+C:\Users\User\Downloads\libCompEmp\src\libCompEmp\obj\Debug\net9.0\refint\libCompEmp.dll
+C:\Users\User\Downloads\libCompEmp\src\libCompEmp\obj\Debug\net9.0\libCompEmp.pdb
+C:\Users\User\Downloads\libCompEmp\src\libCompEmp\obj\Debug\net9.0\ref\libCompEmp.dll
+C:\Users\User\Downloads\libCompEmp\src\libCompEmp\obj\Debug\net9.0\libCompEmp.sourcelink.json
